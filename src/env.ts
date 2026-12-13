@@ -17,4 +17,6 @@ export class Environment extends AppConfig {
 /**
  * Load & export environment variables
  */
-export const env: Environment = configure(Environment);
+export const env: Environment = configure(Environment, {
+	environment: process.env['NODE_ENV'] ?? 'production',
+});
